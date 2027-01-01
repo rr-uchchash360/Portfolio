@@ -2,7 +2,7 @@
 
 Software engineer from Dhaka, Bangladesh. This is the source of my personal portfolio.
 
-**Live:** https://rr-uchchash360.github.io/Portfolio
+**Live:** https://rr-uchchash360.github.io/
 
 ![Portfolio home page](assets/screenshot.png)
 
@@ -17,7 +17,7 @@ Software engineer from Dhaka, Bangladesh. This is the source of my personal port
 
 ## Site features
 
-- English and Bangla
+- Six languages: English, Chinese, Spanish, Arabic (right to left), French and Bangla
 - Light and dark theme, following the system until you toggle it
 - Responsive layout, keyboard focus states and reduced-motion support
 - Plain HTML, CSS and JavaScript with no build step
@@ -28,6 +28,7 @@ Software engineer from Dhaka, Bangladesh. This is the source of my personal port
 index.html          page shell
 assets/content.js   all text and links
 assets/app.js       rendering, language and theme
+assets/i18n.js      Chinese, Spanish, Arabic and French text
 assets/art.js       SVG illustrations
 assets/style.css    styles
 resume.pdf          downloadable resume
